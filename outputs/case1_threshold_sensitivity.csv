@@ -1,0 +1,9 @@
+approach,threshold,candidate_pairs_scored,accepted_links,true_positives,false_positives,false_negatives,precision,recall,f1_score
+Approach 2 probabilistic fuzzy,70,103,93,89,4,11,0.956989247311828,0.89,0.922279792746114
+Approach 2 probabilistic fuzzy,75,103,93,89,4,11,0.956989247311828,0.89,0.922279792746114
+Approach 2 probabilistic fuzzy,80,103,90,86,4,14,0.9555555555555556,0.86,0.9052631578947369
+Approach 2 probabilistic fuzzy,85,103,89,85,4,15,0.9550561797752809,0.85,0.8994708994708994
+Approach 2 probabilistic fuzzy,90,103,89,85,4,15,0.9550561797752809,0.85,0.8994708994708994
+Approach 2 probabilistic fuzzy,95,103,89,85,4,15,0.9550561797752809,0.85,0.8994708994708994
+Approach 2 probabilistic fuzzy,100,103,89,85,4,15,0.9550561797752809,0.85,0.8994708994708994
+Approach 3 LLM binary decision,Answer == Yes,15750,103,97,6,3,0.941747572815534,0.97,0.9556650246305418

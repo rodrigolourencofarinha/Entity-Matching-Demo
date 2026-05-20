@@ -1,0 +1,16 @@
+approach,category,compustat_name,tvl_name,score_or_decision,gold_match,note
+Approach 2 fuzzy,accepted true positive,ABBOTT LABORATORIES,Abbott Laboratories,100.0,Yes,Representative pair from archived output.
+Approach 2 fuzzy,accepted true positive,HONEYWELL INTERNATIONAL INC,Honeywell International Inc,100.0,Yes,Representative pair from archived output.
+Approach 2 fuzzy,accepted true positive,ARCHER-DANIELS-MIDLAND CO,Archer-Daniels-Midland Co,100.0,Yes,Representative pair from archived output.
+Approach 2 fuzzy,accepted false positive,DUPONT DE NEMOURS INC,"DuPont de Nemours, Inc.",100.0,No,Representative pair from archived output.
+Approach 2 fuzzy,accepted false positive,VIATRIS INC,"Viatris, Inc.",100.0,No,Representative pair from archived output.
+Approach 2 fuzzy,accepted false positive,WALGREENS BOOTS ALLIANCE INC,Walgreens Boots Alliance Inc,100.0,No,Representative pair from archived output.
+Approach 3 LLM,accepted true positive,ABBOTT LABORATORIES,Abbott Laboratories,Yes,Yes,"Both names refer to the same company, ABBOTT LABORATORIES, with identical naming in different formats."
+Approach 3 LLM,accepted true positive,HONEYWELL INTERNATIONAL INC,Honeywell International Inc,Yes,Yes,"The two names are identical, referring to the same economic entity, Honeywell International Inc."
+Approach 3 LLM,accepted true positive,ARCHER-DANIELS-MIDLAND CO,Archer-Daniels-Midland Co,Yes,Yes,The two names refer to the same economic entity; the only difference is in the casing of the letters.
+Approach 3 LLM,accepted false positive,ASHLAND INC,Ashland Global Holdings Inc,Yes,No,"Ashland Global Holdings Inc is the current name for Ashland Inc, indicating that they refer to the same economic entity but under different branding."
+Approach 3 LLM,accepted false positive,DUPONT DE NEMOURS INC,"DuPont de Nemours, Inc.",Yes,No,"Both names refer to the same company, which is DuPont de Nemours Inc., correctly represented with slight variations in naming conventions."
+Approach 3 LLM,accepted false positive,VIATRIS INC,"Viatris, Inc.",Yes,No,"The two names refer to the same economic entity, as they are simply different representations of the same company's official name."
+Approach 3 LLM,rejected nonmatch,ABBOTT LABORATORIES,Target Corp,No,No,"Abbott Laboratories and Target Corp are distinct companies operating in different sectors; Abbott is primarily in healthcare and pharmaceuticals, while Target is a retail corporation."
+Approach 3 LLM,rejected nonmatch,ABBOTT LABORATORIES,Qurate Retail Inc,No,No,"ABBOTT LABORATORIES and Qurate Retail Inc are distinct companies operating in different industries; Abbott Laboratories focuses on healthcare and pharmaceuticals, while Qurate Retail Inc is involved in retail and media."
+Approach 3 LLM,rejected nonmatch,ABBOTT LABORATORIES,Illinois Tool Works Inc,No,No,"Abbott Laboratories and Illinois Tool Works Inc are two distinct companies operating in different sectors; Abbott Laboratories focuses on healthcare and pharmaceuticals, while Illinois Tool Works specializes in industrial products and equipment."

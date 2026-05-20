@@ -1,0 +1,10 @@
+Metric,Exact (Gold),Probabilistic / Fuzzy,LLM
+Predicted Pairs,100,90,103
+True Positives,100,86,97
+False Positives,0,4,6
+False Negatives,0,14,3
+True Negatives,0,15646,15644
+Accuracy,100.00%,99.89%,99.94%
+Recall,100.00%,86.00%,97.00%
+Precision,100.00%,95.56%,94.17%
+F1-Score,100.00%,90.53%,95.57%
