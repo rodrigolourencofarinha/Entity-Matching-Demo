@@ -1,7 +1,8 @@
 # Entity Matching Comparison Repository
 
-This repository accompanies the IJRM research note "How to Match Entities in
-Secondary Datasets in Marketing Strategy: Three Approaches."
+This repository is a companion repository with examples for the IJRM article
+"How to Match Entities in Secondary Datasets in Marketing Strategy: Three
+Approaches."
 
 It is a small comparison repository. The goal is to show how three common ways
 of matching entities work on the same types of secondary data researchers often
@@ -84,3 +85,7 @@ pip install -r requirements.txt
 
 If you use this repository, please cite the associated paper and the repository
 version or commit used for your work.
+
+Farinha, R. L., Colicev, A., & Bart, Y. (2026). How to match entities in
+secondary datasets in marketing strategy: Three approaches. *International
+Journal of Research in Marketing*. https://doi.org/10.1016/j.ijresmar.2026.06.003
