@@ -4,6 +4,8 @@ This repository is a companion repository with examples for the IJRM article
 "How to Match Entities in Secondary Datasets in Marketing Strategy: Three
 Approaches."
 
+For the paper, preprint, and related work, see [Rodrigo Farinha's research page](https://rodrigofarinha.com/research/#how-to-match-entities).
+
 It is a small comparison repository. The goal is to show how three common ways
 of matching entities work on the same types of secondary data researchers often
 combine:
